@@ -1,4 +1,4 @@
-## Block Tags
+# Block Tags
 ### #magical_addons:air_like
 - Blocks that act like air.
 
@@ -26,7 +26,7 @@
 ### #magical_addons:valid_spawn
 - Blocks that entities and custom entities can spawn on when the `magical_addons:dimension/*/load_entities.mcfunction` runs.
 
-## Entity Selector Tags
+# Entity Selector Tags
 ### maddons.spell_deflector
 - Entities that deflect spells.
 
@@ -36,7 +36,7 @@
 ### maddons.dev
 - Developer players. Use `/trigger maddons.developer_mode` to toggle.
 
-## Entity Type Tags
+# Entity Type Tags
 ### #magical_addons:spell_deflector
 - Entities that deflect spells.
 
