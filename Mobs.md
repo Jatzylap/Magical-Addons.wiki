@@ -6,4 +6,4 @@ A mob that spawns in the Deep Dark and *Sky Plains* biomes. It drops up to 3 Str
 - Originally conceived as a blueprint for other entities.
 
 ### Automaton
-AKA the ‘Ancient Automaton’. A boss mob that spawns in the *Ancient Temple* and guards the *Staff of Ancients*.
+A boss mob that spawns in the *Ancient Temple* and guards the *Staff of Ancients*.
