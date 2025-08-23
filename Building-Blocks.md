@@ -1,6 +1,6 @@
 ### Sparkstone
-A block crafted in the Wizarding Table using 9 *Sparkstone Shards. It is the base block to the *Aether Portal*.
+A block crafted in the *Wizarding Bench* using 9 *Sparkstone Shards*. It is the base block to the *Aether Portal*.
 
 ### Gravitite block
-A block crafted in the Wizarding Bench using 9 Gravitite Gems.
+A block crafted in the *Wizarding Bench* using 9 *Gravitite Gems*.
 
