@@ -1,2 +1,2 @@
 ## Hyper Mode
-Hyper Mode is activated when your *Mana Bar* exceeds 200 *Sparkstone*. During this time, you will gain extra speed whilst your *Mana Bar* quickly drains excess *Mana*.
+Hyper Mode is activated when your *Mana Bar* exceeds 200 *Sparkstone*. During this time, you are granted extra speed and resistance whilst your *Mana Bar* quickly drains excess *Mana*. -1 *Sparkstone* per tick.
