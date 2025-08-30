@@ -8,8 +8,8 @@
 ### #magical_addons:non_collidable
 - Blocks that entities do not collide with.
 
-### #magical_addons:unmineable
-- Blocks that are considered unmineable.
+### #magical_addons:intangible
+- Blocks that are ignored by the Bookshelf Raycast module.
 
 ### #magical_addons:in_scan
 - Blocks that are tracked when they are placed.
