@@ -1,4 +1,4 @@
-**As of Magical Addons v0.0.1**
+**As of Magical Addons `v0.0.1`**
 
 - Invisible spiders do not have glowing eyes
 - Diffused light from glowing ores shrinks with low FOV or when looking away from its center (billboard culling)
