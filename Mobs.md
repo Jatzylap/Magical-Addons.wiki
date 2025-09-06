@@ -1,9 +1,9 @@
 ### Chicken
-A vanilla mob that shall now get angry when hitting it 3 times.
+A vanilla mob that gets angry when hitting it 3 times.
 
 ### Sculk Spider
 A mob that spawns in the Deep Dark and *Sky Plains* biomes. It drops up to 3 Strings on death.
 > Originally conceived as a blueprint for other entities.
 
 ### Automaton
-A boss mob that spawns in the *Ancient Temple* and guards the *Staff of Ancients*.
+A boss mob that spawns in the *Ancient Temple* and guards the *Staff of Ancients*. It drops an Ender Eye on death.
