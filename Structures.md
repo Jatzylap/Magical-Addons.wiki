@@ -5,7 +5,7 @@ A structure that was once the hideout to an ancient society of magicians (Illage
 Structures that generate near Villages in all Village biomes. They bear exotic items akin to the Wandering Trader offers (perhaps it is where he lives).
 
 ### Ancient Temple
-A structure that generates high up in the Aether dimension. Holds the Staff of Ancients.
+A structure that generates high up in the Aether dimension. Holds the _Staff of Ancients_.
 
 ### Ancient Monolith
 A structure that generates in the Deep Dark biome.
