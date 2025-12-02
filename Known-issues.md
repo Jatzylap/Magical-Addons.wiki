@@ -1,13 +1,11 @@
-**As of Magical Addons `v0.0.1`**
+**As of Magical Addons `v0.1.0`**
 
-- Invisible spiders do not have glowing eyes
-- Diffused light from glowing ores shrinks with low FOV or when looking away from its center (billboard culling)
-- Diffused light from glowing ores mix with colours that conceal it at the center of the screen (alpha is restored in post shaders to hide the light marker when Fabulous graphics are off)
-- Spawners set with commands are invisible until the chunk they are in is reloaded (use `/function magical_addons:dev/reload_sub_chunk` to restore invisible spawners at local sub-chunk)
-- Perforated custom blocks (e.g. Golden oak leaves) cannot be waterlogged
-- Perforated blocks  (e.g. Golden oak leaves) cull nearby unperforated block faces when players cannot reach them (performance)
-- Golden oak leaves do not drop their loot when shears break
-- Double slabs (e.g. Oak slab) briefly display custom block textures when placed
-- Commanding spell does not control custom blocks
-- Bonemeal does not interact with Golden oak sapling
 - Spells have an unusual tendency to backfire
+- Absorbing sonic boom spell from warden deals damage to player
+- Invisible spiders do not have glowing eyes (can be fixed with a mob AI simulation)
+- Automaton shadow is not visible due to model height (can be fixed with a mob AI simulation)
+- Golden oak leaves do not drop their loot when shears break (can be fixed by using double slabs, but decay algorithm currently relies on block entities)
+- Spawners set with commands remain invisible until the chunk is reloaded (can be fixed by running `/function magical_addons:dev/reload_sub_chunk` which restores invisible spawners at local sub-chunk)
+- Sculk spider and Automaton spawn eggs have `missingno` textures
+- Double slabs briefly display custom block textures when placed
+- Perforated custom blocks cannot be waterlogged (won't fix, spawners aren't waterloggable yet)
