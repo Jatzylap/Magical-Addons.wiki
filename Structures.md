@@ -11,4 +11,4 @@ A structure that generates high up in the Aether dimension. Holds the _Staff of 
 A structure that generates in the Deep Dark biome.
 
 ### Ominous Tower
-A structure that generates in the Magnetic Fields biome.
+A structure that generates in the *Aether*'s Magnetic Fields.
