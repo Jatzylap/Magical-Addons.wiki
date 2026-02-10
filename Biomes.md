@@ -8,5 +8,5 @@ A biome containing tall wood buildings with torches.
 ### Sky Plains
 A biome where the Breeze dwells. Golden oak trees and lavender bushes may generate. Similar to the Plains biome in the Overworld.
 
-## Magnetic Fields
+### Magnetic Fields
 A biome home to the Golden oak trees. Bears similar colour tones to the Overworld savanna.
