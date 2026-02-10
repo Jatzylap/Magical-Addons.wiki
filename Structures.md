@@ -9,3 +9,6 @@ A structure that generates high up in the Aether dimension. Holds the _Staff of 
 
 ### Ancient Monolith
 A structure that generates in the Deep Dark biome.
+
+### Ominous Tower
+A structure that generates in the Magnetic Fields biome.
