@@ -22,5 +22,5 @@ Wand types:
 A special weapon that Absorbs up to 6 magic spells and deflects physical projectiles as long as you are holding it in the left or right hand (e.g. arrows, fireballs… etc).
 
 The magic spells that can be absorbed are:
-- Sonic Booms (via Wardens)
-- Wand spells (via the enchanting table)
+- Sonic Booms (via Warden's sonic boom)
+- Wand enchantments (via the enchanting table or Evoker)
