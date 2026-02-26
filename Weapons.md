@@ -9,7 +9,7 @@ Dagger types:
 - Netherite 
 
 ### Wands
-Wands that use *Sparkstone* as fuel. They can wield only 1 of 6 different spells provided by the Enchanting Table. Crafted in a Crafting Table. You can cast spells with your enchanted wand in the left or right hand.
+Wands that use *Sparkstone* as fuel. They can hold only 1 spell enchantment provided by the Enchanting Table. Assembled in a Crafting Table. You can cast spells with your enchanted wand in the left or right hand.
 Wand types:
 - Wooden
 - Stone
@@ -19,8 +19,8 @@ Wand types:
 - Netherite 
 
 ### Ancient Staff
-A special weapon that Absorbs up to 6 magic spells and deflects physical projectiles as long as you are holding it in the left or right hand (e.g. arrows, fireballs… etc).
+A special weapon that Absorbs magic spells and deflects certain physical projectiles (e.g. arrows, fireballs… etc) as long as you are holding it.
 
 The magic spells that can be absorbed are:
-- Sonic Booms (via Warden's sonic boom)
-- Wand enchantments (via the enchanting table or Evoker)
+- Sonic Booms (when hit by Warden's sonic boom)
+- Wand enchantments (via the enchanting table or when hit by Evoker fangs)
