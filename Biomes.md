@@ -1,5 +1,5 @@
 ### Sparkstone Grove
-The only biome that Sparkstone geodes generate in. Similar to the Overworld forests.
+The only biome where Sparkstone Geodes generate. Similar to the Overworld forests.
 
 ### Silent Cities
 A biome containing tall wood buildings with torches.
