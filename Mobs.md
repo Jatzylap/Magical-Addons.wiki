@@ -6,7 +6,7 @@ A mob that spawns in the Deep Dark and *Sky Plains* biomes. It drops up to 3 Str
 > Originally conceived as a blueprint for other entities.
 
 ### Automaton
-A boss mob that spawns in the *Ancient Temple* and guards the *Staff of Ancients*. It drops an Ender Eye on death.
+A boss mob that spawns in the Ancient Temple and guards the Staff of Ancients. It drops an Ender Eye on death.
 
 ### Sparkstone Golem
-A mini-boss mob that spawns atop the *Ominous Tower*.
+A mini-boss mob that spawns atop the Ominous Tower.
