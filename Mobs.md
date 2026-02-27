@@ -2,7 +2,7 @@
 A vanilla mob that gets angry when hitting it 3 times.
 
 ### Sculk Spider
-A mob that spawns in the Deep Dark and *Sky Plains* biomes. It drops up to 3 Strings on death.
+A mob that spawns in the Deep Dark and Sky Plains biomes. It drops up to 3 Strings on death.
 > Originally conceived as a blueprint for other entities.
 
 ### Automaton
