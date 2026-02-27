@@ -5,6 +5,7 @@ Dagger types:
 - Stone
 - Iron
 - Golden
+- Copper
 - Diamond
 - Netherite 
 
@@ -15,6 +16,7 @@ Wand types:
 - Stone
 - Iron
 - Golden
+- Copper
 - Diamond
 - Netherite 
 
