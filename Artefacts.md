@@ -1,5 +1,5 @@
 ### Cursed Head
-A vanity block found in Woodland Mansion chests.
+A vanity artefact found in Woodland Mansion chests.
 
 ### ‘Deep Note’ Goat Horn
 An easter egg item often procured from Screaming Goats when they ram into blocks. Plays the ‘Deep Note’ sound.
