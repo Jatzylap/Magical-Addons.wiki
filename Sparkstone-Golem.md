@@ -1,0 +1,1 @@
+A mini-boss mob that spawns atop the Ominous Tower. It drops between 3 and 7 Sparkstone Shards on death.
