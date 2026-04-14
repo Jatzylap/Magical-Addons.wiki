@@ -1,0 +1,1 @@
+Allows you to craft Gravitite Armour. Looted in Gravitite Ore in the Aether dimension. Dropping the item causes it to float skyward.
