@@ -1,0 +1,1 @@
+Freezes the surface and suffocates entities in ice blocks when the spell lands.
