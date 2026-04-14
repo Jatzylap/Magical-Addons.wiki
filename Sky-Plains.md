@@ -1,0 +1,1 @@
+A biome where the Breeze dwells. Golden Oak Trees and Lavender Bushes may generate. Similar in style to the Plains biome of the Overworld.
