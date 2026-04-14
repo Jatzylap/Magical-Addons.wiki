@@ -1,0 +1,1 @@
+Diamond variant of Dagger item.
