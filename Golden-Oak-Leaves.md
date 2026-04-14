@@ -1,0 +1,1 @@
+A block that generates on Golden oak trees and decays when exceeding a distance of 7 leaf blocks from oak logs or cannot reach them.
