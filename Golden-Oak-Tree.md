@@ -1,0 +1,1 @@
+Similar to Oak Trees in shape. Bears [Golden Oak Leaves](https://github.com/Jatzylap/Magical-Addons/wiki/Golden-Oak-Leaves) that drop either Sticks, [Golden Oak Saplings](https://github.com/Jatzylap/Magical-Addons/wiki/Golden-Oak-Sapling) or Golden Apples.
