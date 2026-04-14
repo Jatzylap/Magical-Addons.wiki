@@ -9,3 +9,4 @@
 * [Biomes](https://github.com/Jatzylap/Magical-Addons/wiki/Biomes)
 * [Dimensions](https://github.com/Jatzylap/Magical-Addons/wiki/Dimensions)
 * [Easter Eggs](https://github.com/Jatzylap/Magical-Addons/wiki/Easter-Eggs)
+* [Technical](https://github.com/Jatzylap/Magical-Addons/wiki/Technical)
