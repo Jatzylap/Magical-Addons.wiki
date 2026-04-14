@@ -2,7 +2,6 @@
 * [Blocks](https://github.com/Jatzylap/Magical-Addons/wiki/Blocks)
 * [Entities](https://github.com/Jatzylap/Magical-Addons/wiki/Entities)
 * [Enchantments](https://github.com/Jatzylap/Magical-Addons/wiki/Enchantments)
-* [Recipes](https://github.com/Jatzylap/Magical-Addons/wiki/Recipes)
 * [Effects](https://github.com/Jatzylap/Magical-Addons/wiki/Effects)
 * [Structures](https://github.com/Jatzylap/Magical-Addons/wiki/Structures)
 * [Features](https://github.com/Jatzylap/Magical-Addons/wiki/Features)
@@ -10,3 +9,4 @@
 * [Dimensions](https://github.com/Jatzylap/Magical-Addons/wiki/Dimensions)
 * [Easter Eggs](https://github.com/Jatzylap/Magical-Addons/wiki/Easter-Eggs)
 * [Technical](https://github.com/Jatzylap/Magical-Addons/wiki/Technical)
+* [Recipes](https://github.com/Jatzylap/Magical-Addons/wiki/Recipes)
