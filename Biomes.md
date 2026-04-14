@@ -1,12 +1,4 @@
-### Sparkstone Grove
-The only biome where Sparkstone Geodes generate. Similar to the Overworld forests.
-
-### Silent Cities
-A biome containing tall wood buildings with torches.
-> Inspired by a reddit post by Jestrada51 titled: _Been building these for like 7 yrs, I call them “cities”_.
-
-### Sky Plains
-A biome where the Breeze dwells. Golden oak trees and lavender bushes may generate. Similar to the Plains biome in the Overworld.
-
-### Magnetic Fields
-A biome home to the Golden oak trees. Bears similar colour tones to the Overworld savanna.
+[Sparkstone Grove](https://github.com/Jatzylap/Magical-Addons/wiki/Sparkstone-Grove)
+[Silent Cities](https://github.com/Jatzylap/Magical-Addons/wiki/Silent-Cities)
+[Sky Plains](https://github.com/Jatzylap/Magical-Addons/wiki/Sky-Plains)
+[Magnetic Fields](https://github.com/Jatzylap/Magical-Addons/wiki/Magnetic-Fields)
