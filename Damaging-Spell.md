@@ -1,0 +1,1 @@
+Damages the entity hit by the spell.
