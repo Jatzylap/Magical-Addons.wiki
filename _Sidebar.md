@@ -1,6 +1,7 @@
 * [Items](https://github.com/Jatzylap/Magical-Addons/wiki/Items)
 * [Blocks](https://github.com/Jatzylap/Magical-Addons/wiki/Blocks)
 * [Entities](https://github.com/Jatzylap/Magical-Addons/wiki/Entities)
+* [Dimensions](https://github.com/Jatzylap/Magical-Addons/wiki/Dimensions)
 * [Enchantments](https://github.com/Jatzylap/Magical-Addons/wiki/Enchantments)
 * [Recipes (WIP)](https://github.com/Jatzylap/Magical-Addons/wiki/Recipes)
 * [Effects](https://github.com/Jatzylap/Magical-Addons/wiki/Effects)
