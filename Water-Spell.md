@@ -1,0 +1,1 @@
+Soaks blocks and entities with water when the spell lands.
