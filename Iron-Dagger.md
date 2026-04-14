@@ -1,1 +1,1 @@
-Iron variant of Dagger item.
+Iron variant of Dagger item that acts as a melee and ranged weapon. Deals half the damage of its sword counterpart. Assembled in a Crafting Table.
