@@ -1,0 +1,1 @@
+Allows you to craft Sparkstone. Dropped by Sparkstone Clusters.
