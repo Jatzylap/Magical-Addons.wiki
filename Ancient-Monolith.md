@@ -1,0 +1,1 @@
+A structure that generates in the Deep Dark biome.
