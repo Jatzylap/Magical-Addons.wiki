@@ -1,7 +1,5 @@
 * [Ancient Staff](https://github.com/Jatzylap/Magical-Addons/wiki/Ancient_Staff)
-* [
-Automaton Spawn Egg](https://github.com/Jatzylap/Magical-Addons/wiki/
-Automaton_Spawn_Egg)
+* [Automaton Spawn Egg](https://github.com/Jatzylap/Magical-Addons/wiki/Automaton_Spawn_Egg)
 * [Copper Dagger](https://github.com/Jatzylap/Magical-Addons/wiki/Copper_Dagger)
 * [Copper Wand](https://github.com/Jatzylap/Magical-Addons/wiki/Copper_Wand)
 * [Cursed Head](https://github.com/Jatzylap/Magical-Addons/wiki/Cursed_Head)
@@ -19,13 +17,9 @@ Automaton_Spawn_Egg)
 * [Sparkstone Orb](https://github.com/Jatzylap/Magical-Addons/wiki/Sparkstone_Orb)
 * [Sparkstone Dust](https://github.com/Jatzylap/Magical-Addons/wiki/Sparkstone_Dust)
 * [Sparkstone Shard](https://github.com/Jatzylap/Magical-Addons/wiki/Sparkstone_Shard)
-* [
-Sculk Spider Spawn Egg](https://github.com/Jatzylap/Magical-Addons/wiki/
-Sculk_Spider_Spawn_Egg)
+* [Sculk Spider Spawn Egg](https://github.com/Jatzylap/Magical-Addons/wiki/Sculk_Spider_Spawn_Egg)
 * [Soul Bottle](https://github.com/Jatzylap/Magical-Addons/wiki/Soul_Bottle)
-* [
-Sparkstone Golem Spawn Egg](https://github.com/Jatzylap/Magical-Addons/wiki/
-Sparkstone_Golem_Spawn_Egg)
+* [Sparkstone Golem Spawn Egg](https://github.com/Jatzylap/Magical-Addons/wiki/Sparkstone_Golem_Spawn_Egg)
 * [Stone Dagger](https://github.com/Jatzylap/Magical-Addons/wiki/Stone_Dagger)
 * [Stone Wand](https://github.com/Jatzylap/Magical-Addons/wiki/Stone_Wand)
 * [Wooden Dagger](https://github.com/Jatzylap/Magical-Addons/wiki/Wooden_Dagger)
