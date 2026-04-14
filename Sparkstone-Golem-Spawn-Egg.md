@@ -1,0 +1,1 @@
+An item that spawns the Sparkstone Golem mob.
