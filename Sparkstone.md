@@ -1,0 +1,1 @@
+A block crafted using 4 Sparkstone Shards.
