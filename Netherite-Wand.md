@@ -1,1 +1,1 @@
-Netherite variant of Wand item.
+Netherite variant of Wand item. Crafted in the Smithing Table.
