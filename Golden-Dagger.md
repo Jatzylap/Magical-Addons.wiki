@@ -1,0 +1,1 @@
+Golden variant of Dagger item.
