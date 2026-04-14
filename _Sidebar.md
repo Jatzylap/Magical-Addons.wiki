@@ -4,3 +4,4 @@
 * [Structures](https://github.com/Jatzylap/Magical-Addons/wiki/Structures)
 * [Biomes](https://github.com/Jatzylap/Magical-Addons/wiki/Biomes)
 * [Recipes](https://github.com/Jatzylap/Magical-Addons/wiki/Recipes)
+* [Other](https://github.com/Jatzylap/Magical-Addons/wiki/Other)
