@@ -1,0 +1,1 @@
+Allows you to brew a Potion of Recharging. Occasionally dropped by Sparkstone Clusters.
