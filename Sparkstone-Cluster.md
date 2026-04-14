@@ -1,0 +1,1 @@
+A block that generates in Sparkstone Geodes. They drop Sparkstone Shards and sometimes Sparkstone Dust.
