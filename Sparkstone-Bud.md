@@ -1,0 +1,1 @@
+Blocks that generate in Sparkstone Geodes. They do not drop anything but themselves when mined with the Silk Touch enchantment.
