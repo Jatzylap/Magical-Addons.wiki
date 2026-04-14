@@ -1,0 +1,1 @@
+A boss mob that spawns in the Ancient Temple and guards the Ancient Staff. It drops an Ender Eye on death.
