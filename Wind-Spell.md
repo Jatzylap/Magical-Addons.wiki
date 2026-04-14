@@ -1,0 +1,1 @@
+Launches entities into the air or knocks them around based on where the spell lands (just like a Wind Charge projectile).
