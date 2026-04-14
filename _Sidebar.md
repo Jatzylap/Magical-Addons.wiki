@@ -3,5 +3,5 @@
 * [Entities](https://github.com/Jatzylap/Magical-Addons/wiki/Entities)
 * [Structures](https://github.com/Jatzylap/Magical-Addons/wiki/Structures)
 * [Biomes](https://github.com/Jatzylap/Magical-Addons/wiki/Biomes)
-* [Recipes (WIP](https://github.com/Jatzylap/Magical-Addons/wiki/Recipes)
+* [Recipes (WIP)](https://github.com/Jatzylap/Magical-Addons/wiki/Recipes)
 * [Easter Eggs](https://github.com/Jatzylap/Magical-Addons/wiki/Easter-Eggs)
