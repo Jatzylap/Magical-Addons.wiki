@@ -1,0 +1,6 @@
+* [Items](https://github.com/Jatzylap/Magical-Addons/wiki/Items)
+* [Blocks](https://github.com/Jatzylap/Magical-Addons/wiki/Blocks)
+* [Entities](https://github.com/Jatzylap/Magical-Addons/wiki/Entities)
+* [Structures](https://github.com/Jatzylap/Magical-Addons/wiki/Structures)
+* [Biomes](https://github.com/Jatzylap/Magical-Addons/wiki/Biomes)
+* [Recipes](https://github.com/Jatzylap/Magical-Addons/wiki/Recipes)
