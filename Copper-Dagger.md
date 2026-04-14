@@ -1,1 +1,1 @@
-Copper variant of Dagger item.
+Copper variant of Dagger item that acts as a melee and ranged weapon. Deals half the damage of their sword counterparts. Assembled in a Crafting Table.
