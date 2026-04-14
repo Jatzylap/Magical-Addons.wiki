@@ -1,0 +1,1 @@
+A chicken will get angry when hitting it 3 times. Angers all nearby chickens.
