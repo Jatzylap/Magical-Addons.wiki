@@ -1,0 +1,1 @@
+A biome home to the Golden oak trees. Bears similar colour tones to the Overworld savanna.
