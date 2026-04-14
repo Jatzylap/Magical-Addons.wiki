@@ -1,1 +1,1 @@
-An easter egg item often procured from Screaming Goats when they ram into blocks. Plays the ‘Deep Note’ sound.
+An easter egg item often procured from Screaming Goats when they ram into blocks. Plays the ‘Deep Note’ sound from THX.
