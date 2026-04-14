@@ -1,1 +1,1 @@
-Diamond variant of Wand item.
+Diamond variant of Wand item that uses Mana as fuel. Holds only 1 spell enchantment provided by the Enchanting Table. Assembled in a Crafting Table.
