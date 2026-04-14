@@ -1,1 +1,1 @@
-A foggy dimension in the sky where lies the [Ancient Staff](https://github.com/Jatzylap/Magical-Addons/wiki/Ancient-Staff). It is a reimagining of the original Aether mod dimension.
+A foggy dimension in the sky where lies the [Ancient Staff](https://github.com/Jatzylap/Magical-Addons/wiki/Ancient-Staff). It is a reimagining of the Aether mod dimension.
