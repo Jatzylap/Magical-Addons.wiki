@@ -1,0 +1,1 @@
+Controls blocks and entities outside the #magical_addons:uncontrollable tag. Click once on a block or entity to control it, click again to stop.
