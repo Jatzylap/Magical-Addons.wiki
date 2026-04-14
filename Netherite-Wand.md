@@ -1,1 +1,1 @@
-Netherite variant of Wand item. Crafted in the Smithing Table.
+Netherite variant of Wand item that uses Mana as fuel. Holds only 1 spell enchantment provided by the Enchanting Table. Crafted in the Smithing Table.
