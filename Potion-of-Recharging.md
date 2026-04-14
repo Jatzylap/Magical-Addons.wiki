@@ -1,0 +1,1 @@
+A potion which instantly grants 50 points of Mana when consumed. If consuming more than your Mana Bar can take, you will get the Hyper Mode effect.
