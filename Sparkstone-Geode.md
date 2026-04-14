@@ -1,0 +1,1 @@
+Similar to Amethyst Geodes. They contain [Sparkstone Clusters](https://github.com/Jatzylap/Magical-Addons/wiki/Sparkstone-Cluster) and [Sparkstone Buds](https://github.com/Jatzylap/Magical-Addons/wiki/Sparkstone-Bud).
