@@ -1,0 +1,1 @@
+Summons evoker fangs (just like the Evoker) in a straight line from the caster.
