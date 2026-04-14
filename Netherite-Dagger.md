@@ -1,1 +1,1 @@
-Netherite variant of Dagger item.
+Netherite variant of Dagger item. Crafted in the Smithing Table.
