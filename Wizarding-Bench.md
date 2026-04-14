@@ -1,0 +1,1 @@
+Allows you to craft Sparkstone Shards from Echo Shards but requires a Sparkstone Orb. Every crafted recipe deals 1 damage point to the Sparkstone Orb.
