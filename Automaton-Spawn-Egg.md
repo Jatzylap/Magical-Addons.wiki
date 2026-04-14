@@ -1,0 +1,1 @@
+An item that spawns the Automaton boss mob.
