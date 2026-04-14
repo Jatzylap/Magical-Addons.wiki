@@ -1,0 +1,1 @@
+Sets fire to blocks and burns entities when the spell lands.
