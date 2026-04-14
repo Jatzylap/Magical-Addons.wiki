@@ -1,0 +1,1 @@
+A structure that generates high up in the Aether dimension. Holds the _Staff of Ancients_ or the _Sparkstone Orb_.
