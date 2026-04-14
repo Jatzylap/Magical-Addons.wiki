@@ -1,0 +1,1 @@
+Structures that generate near Villages in all Village biomes. They bear exotic items akin to the Wandering Trader offers (perhaps it is where he lives).
