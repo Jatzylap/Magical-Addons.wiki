@@ -1,0 +1,1 @@
+Iron variant of Wand item.
