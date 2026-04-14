@@ -8,6 +8,7 @@
 * [Diamond Wand](https://github.com/Jatzylap/Magical-Addons/wiki/Diamond-Wand)
 * [Golden Dagger](https://github.com/Jatzylap/Magical-Addons/wiki/Golden-Dagger)
 * [Golden Wand](https://github.com/Jatzylap/Magical-Addons/wiki/Golden-Wand)
+* [Gravitite Armour](https://github.com/Jatzylap/Magical-Addons/wiki/Gravitite-Armour)
 * [Gravitite Gem](https://github.com/Jatzylap/Magical-Addons/wiki/Gravitite-Gem)
 * [Iron Dagger](https://github.com/Jatzylap/Magical-Addons/wiki/Iron-Dagger)
 * [Iron Wand](https://github.com/Jatzylap/Magical-Addons/wiki/Iron-Wand)
