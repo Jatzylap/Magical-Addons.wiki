@@ -1,0 +1,1 @@
+A block that generates on plant blocks (e.g. Grass block) in the Sky Plains and Sparkstone Grove biomes of the Aether dimension.
