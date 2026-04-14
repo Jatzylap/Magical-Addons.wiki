@@ -1,0 +1,1 @@
+A block that generates in the Aether dimension.
