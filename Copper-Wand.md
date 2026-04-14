@@ -1,0 +1,1 @@
+Copper variant of Wand item.
