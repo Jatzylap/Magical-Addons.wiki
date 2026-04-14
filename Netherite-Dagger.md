@@ -1,0 +1,1 @@
+Netherite variant of Dagger item.
