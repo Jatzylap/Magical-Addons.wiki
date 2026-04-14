@@ -1,0 +1,1 @@
+The only biome where Sparkstone Geodes generate. Similar to the Overworld forests.
