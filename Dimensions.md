@@ -1,1 +1,1 @@
-* [The Aether](https://github.com/Jatzylap/Magical-Addons/wiki/The Aether)
+* [The Aether](https://github.com/Jatzylap/Magical-Addons/wiki/The-Aether)
