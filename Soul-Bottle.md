@@ -1,0 +1,1 @@
+An item found in Witch Doctor Huts which may restore or withdraw health from you when consumed.
