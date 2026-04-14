@@ -1,1 +1,1 @@
-Allows you to brew a Potion of Recharging. Occasionally dropped by Sparkstone Clusters.
+Allows you to brew Potions of Recharging. Can be found in Witch Doctor Huts or Ritual Sanctuaries. Sparkstone Clusters also have a small chance of dropping this item.
