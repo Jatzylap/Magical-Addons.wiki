@@ -1,0 +1,1 @@
+A structure that was once the hideout to an ancient society of magicians (Illagers of course). Generates in the *Aether*.
