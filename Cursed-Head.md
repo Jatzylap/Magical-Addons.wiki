@@ -1,0 +1,1 @@
+A vanity artefact found in Woodland Mansion chests.
