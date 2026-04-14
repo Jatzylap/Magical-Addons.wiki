@@ -1,0 +1,1 @@
+Grows into a Golden Oak Tree after 100 ticks.
