@@ -1,0 +1,1 @@
+* [Chicken Anger](https://github.com/Jatzylap/Magical-Addons/wiki/Chicken-Anger)
