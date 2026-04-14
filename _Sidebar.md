@@ -2,6 +2,7 @@
 * [Blocks](https://github.com/Jatzylap/Magical-Addons/wiki/Blocks)
 * [Entities](https://github.com/Jatzylap/Magical-Addons/wiki/Entities)
 * [Structures](https://github.com/Jatzylap/Magical-Addons/wiki/Structures)
+* [Features](https://github.com/Jatzylap/Magical-Addons/wiki/Features)
 * [Biomes](https://github.com/Jatzylap/Magical-Addons/wiki/Biomes)
 * [Recipes (WIP)](https://github.com/Jatzylap/Magical-Addons/wiki/Recipes)
 * [Easter Eggs](https://github.com/Jatzylap/Magical-Addons/wiki/Easter-Eggs)
