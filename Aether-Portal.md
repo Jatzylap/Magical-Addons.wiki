@@ -1,1 +1,1 @@
-Allows you to travel between the Aether and the Overworld dimensions. Activates when a White Bed is struck by lightning. Drops a White Bed when mined.
+Allows you to travel between the Aether and the Overworld dimensions. Activates when a White Bed is struck by a Lightning Bolt. Drops a White Bed when mined.
