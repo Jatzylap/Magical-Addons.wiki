@@ -1,1 +1,1 @@
-Electricutes entities caught up in the field where the spell landed. The lightning lands a strike every 1/2s at a range of 4 blocks.
+Strikes a Lightning Bolt where the spell landed. Turns a White Bed into an [Aether Portal](https://github.com/Jatzylap/Magical-Addons/wiki/Aether-Portal).
