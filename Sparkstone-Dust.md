@@ -1,1 +1,1 @@
-Allows you to brew Potions of Recharging. Can be found in Witch Doctor Huts or Ritual Sanctuaries. Sparkstone Clusters also have a small chance of dropping this item.
+Allows you to brew Potions of Recharging. Can be found in Witch Doctor Huts or Ritual Sanctuaries. Sparkstone Clusters also have a small chance of dropping this item. Allays drop them on death. Witches can also drop them on death.
