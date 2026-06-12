@@ -1,1 +1,1 @@
-A biome home to the Golden oak trees. Bears similar colour tones to the Overworld savanna.
+A biome home to the [Golden Oak Tree](https://github.com/Jatzylap/Magical-Addons/wiki/Golden-Oak-Tree). Bears similar colour tones to the Overworld savanna.
