@@ -1,1 +1,1 @@
-A structure that generates high up in the Aether dimension. Holds the _Staff of Ancients_ or the _Sparkstone Orb_.
+A structure that generates high up in the [Aether](https://github.com/Jatzylap/Magical-Addons/wiki/Aether) dimension. Holds the [Ancient Staff](https://github.com/Jatzylap/Magical-Addons/wiki/Ancient-Staff) or the [Sparkstone Orb](https://github.com/Jatzylap/Magical-Addons/wiki/Sparkstone-Orb).
