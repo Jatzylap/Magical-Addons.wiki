@@ -1,1 +1,1 @@
-Grows into a Golden Oak Tree after 100 ticks.
+Grows into a [Golden Oak Tree](https://github.com/Jatzylap/Magical-Addons/wiki/Golden-Oak-Tree) after 100 ticks.
