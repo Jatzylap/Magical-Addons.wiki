@@ -1,1 +1,1 @@
-A boss mob that spawns in the Ancient Temple and guards the Ancient Staff. It drops an Ender Eye on death.
+A boss mob that spawns in the [Ancient Temple](https://github.com/Jatzylap/Magical-Addons/wiki/Ancient-Temple) and guards the [Ancient Staff](https://github.com/Jatzylap/Magical-Addons/wiki/Ancient-Staff). It drops an Ender Eye on death.
