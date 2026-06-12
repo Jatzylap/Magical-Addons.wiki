@@ -1,1 +1,1 @@
-A block that generates on Golden oak trees and decays when exceeding a distance of 7 leaf blocks from or cannot reach its oak log. They become persistent when placed by the player.
+A block that generates on the [Golden Oak Tree](https://github.com/Jatzylap/Magical-Addons/wiki/Golden-Oak-Tree) and decays when exceeding a distance of 7 leaf blocks from or cannot reach an Oak Log. They become persistent when placed by the player.
