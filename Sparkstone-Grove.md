@@ -1,1 +1,1 @@
-The only biome where Sparkstone Geodes generate. Similar to the Overworld forests.
+The only biome where the [Sparkstone Geode](https://github.com/Jatzylap/Magical-Addons/wiki/Sparkstone-Geode) generates. Similar to the Overworld forests.
