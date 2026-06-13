@@ -1,0 +1,1 @@
+When held, this item attracts all nearby items, spells and projectiles towards the bearer (player-only).
