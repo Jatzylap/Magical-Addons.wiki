@@ -25,3 +25,4 @@
 * [Stone Wand](https://github.com/Jatzylap/Magical-Addons/wiki/Stone-Wand)
 * [Wooden Dagger](https://github.com/Jatzylap/Magical-Addons/wiki/Wooden-Dagger)
 * [Wooden Wand](https://github.com/Jatzylap/Magical-Addons/wiki/Wooden-Wand)
+* [Ring of Magnetism](https://github.com/Jatzylap/Magical-Addons/wiki/Ring-Of-Magnetism)
